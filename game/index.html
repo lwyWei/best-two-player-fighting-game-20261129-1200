@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember Clash — Two-Player Fighting Game</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #12081f; height: 100%; }
+  body { display: flex; flex-direction: column; align-items: center; justify-content: center; font-family: Arial, sans-serif; color: #e8e8f2; }
+  h1 { margin: 0 0 8px; font-size: 22px; letter-spacing: 2px; }
+  h1 span.ember { color: #ff5a1f; }
+  h1 span.frost { color: #3aa7ff; }
+  canvas { background: #160b26; border: 3px solid #ffd23e; border-radius: 8px; max-width: 96vw; max-height: 82vh; }
+  p.controls { margin: 10px 0 0; font-size: 14px; color: #c9c9d6; text-align: center; }
+  p.controls b { color: #ffd23e; }
+</style>
+</head>
+<body>
+<h1><span class="ember">EMBER</span> CLASH <span class="frost">— TWO-PLAYER FIGHTING</span></h1>
+<canvas id="game" width="1280" height="720"></canvas>
+<p class="controls"><b>Player 1:</b> WASD move · F punch · G kick · H special · S block &nbsp;|&nbsp; <b>Player 2:</b> Arrow keys · K punch · L kick · ; special · ↓ block &nbsp;|&nbsp; Enter to start · R to restart</p>
+<script type="module" src="./fighting-game.js"></script>
+</body>
+</html>
